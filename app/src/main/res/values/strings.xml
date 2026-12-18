@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deep Freeze</string>
+    <string name="usage_access_rationale">Usage Access is optional and lets Deep Freeze display app sizes and recently used timestamps on-device.</string>
+</resources>

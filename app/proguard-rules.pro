@@ -1,0 +1,2 @@
+-keep class com.deepfreeze.vivoy83.core.DeepFreezeAdminReceiver { *; }
+-dontwarn android.app.usage.StorageStatsManager
